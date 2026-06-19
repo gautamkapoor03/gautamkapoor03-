@@ -38,5 +38,5 @@ Focused on transforming raw data into meaningful insights and business-driven de
 ---
 
 ## Contact
-
+Gmail gautamkapoorofficial09@gmail.com 
 Open to internships, collaborations, and data-related opportunities.
